@@ -29,7 +29,9 @@ $\frac{11}{2340}x^{2}+\frac{193}{2340}x = b$, where $x$ is work time and $b$ is 
 
 # Other Notes
 
-This was an archived personal project from my Desktop folder. Some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use, but I participated in various design decisions made when arranging things within the Godot editor. There was also some Microsoft Copilot use when coming up with the formula by providing the 3 points, asking for a formula to try out, and verifying it in Desmos.
+This was an archived personal project from my Desktop folder. There are 
+
+Some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use, but I participated in various design decisions made when arranging things within the Godot editor. There was also some Microsoft Copilot use when coming up with the formula by providing the 3 points, asking for a formula to try out, and verifying it in Desmos.
 
 There are also various features that are missing:
 - Typing in the time spent on task rather than relying on the stopwatch (while it may open up some room for cheating the system, it can be more convenient than having to remember to press the stopwatch button before starting the task)

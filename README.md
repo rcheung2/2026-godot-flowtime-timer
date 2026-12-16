@@ -3,6 +3,19 @@ Based on an alternative to Pomodoro. Using a stopwatch to track time spent on a 
 
 # How to Use
 
+This is the general loop:
+1. Press Play to start the Work timer. (leftmost button, one right-facing triangle)
+2. Press Stop to stop the Work timer. (middle button, has a square)
+3. Press Play to start the Break timer. (leftmost button, one right-facing triangle)
+4. When the Break timer ends, you will hear a sound.
+
+There are extra buttons in Work mode:
+- Pause: You can pause a Work or Break timer if desired. It is positioned in the same position as the Play button when the timer is active. (leftmost button, two vertical bars)
+- Reset: You can reset a Work timer to zero early if desired. (rightmost button, a circular arrow)
+
+There is also an extra button in Break mode:
+- Skip: You can skip the break and go directly to Work mode without the alarm sound, if desired. (rightmost button, two right-facing triangles and a vertical bar)
+
 # The Flowtime Formula
 
 There were 3 different pomodoro schemes taken into account for this formula:

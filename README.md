@@ -1,6 +1,17 @@
 # 2026-flowtime-timer
 Based on an alternative to Pomodoro. Using a stopwatch to track time spent on a task, it will automatically calculate a break time and play a sound when the break ends. This was decided because I wanted tasks to conclude naturally instead of being interrupted midway through flow state by an alarm, but I allowed it for break time.
 
+# Formula
+
+There were 3 different pomodoro schemes taken into account for this formula:
+- (not on task) 0 minutes on task: 0-minute break
+- (standard Pomodoro) 25 minutes on task: 5-minute break
+- (DeskTime, 2014) 52 minutes on task: 17-minute break
+
+The following formula works for all of the above, and can be used to find intermediate cases and extrapolate further.
+
+$\frac{11}{2340}x^{2}+\frac{193}{2340}x$
+
 # Other Notes
 
 This was an archived personal project from my Desktop folder. Some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use, but I participated in various design decisions made when arranging things within the Godot editor and coming up with the formula.

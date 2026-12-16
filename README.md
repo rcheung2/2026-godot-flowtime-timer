@@ -10,7 +10,7 @@ There were 3 different pomodoro schemes taken into account for this formula:
 
 The following formula works for all of the above, and can be used to find intermediate cases and extrapolate further.
 
-$\frac{11}{2340}x^{2}+\frac{193}{2340}x = b$, where x is work time and b is break time. Both are measured in minutes.
+$\frac{11}{2340}x^{2}+\frac{193}{2340}x = b$, where $x$ is work time and $b$ is break time. Both are measured in minutes.
 
 # Other Notes
 

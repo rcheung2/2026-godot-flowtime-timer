@@ -3,7 +3,7 @@ Based on an alternative to Pomodoro. Using a stopwatch to track time spent on a 
 
 # Other Notes
 
-This was an archived personal project from my Desktop folder. Some amount of Microsoft Copilot was used to look up code for certain things, but I participated in some of the decisions made when arranging things within the Godot editor.
+This was an archived personal project from my Desktop folder. Some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use, but I participated in various design decisions made when arranging things within the Godot editor and coming up with the formula.
 
 There are also various features that are missing:
 - Typing in the time spent on task rather than relying on the stopwatch (while it may open up some room for cheating the system, it can be more convenient than having to remember to press the stopwatch button before starting the task)

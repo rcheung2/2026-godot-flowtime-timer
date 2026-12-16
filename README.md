@@ -1,2 +1,16 @@
 # 2026-flowtime-timer
 Based on an alternative to Pomodoro. Using a stopwatch to track time spent on a task, it will automatically calculate a break time and play a sound when the break ends. This was decided because I wanted tasks to conclude naturally instead of being interrupted midway through flow state by an alarm, but I allowed it for break time.
+
+# Other Notes
+
+This was an archived personal project from my Desktop folder. Some amount of Microsoft Copilot was used to look up code for certain things, but I participated in some of the decisions made when arranging things within the Godot editor.
+
+There are also various features that are missing:
+- Typing in the time spent on task rather than relying on the stopwatch (while it may open up some room for cheating the system, it can be more convenient than having to remember to press the stopwatch button before starting the task)
+- Changing the alarm tone. Since it was a personal project I just put my own hardcoded alarm tone and left it there.
+
+# About the images and alarm file
+
+The images were created in LibreOffice Impress and pasted into Microsoft Paint. Before uploading the project to this repository, I decided to make higher-resolution images.
+
+I made the alarm tone in REAPER using white noise along with some delay effects and Reaverbate, and possibly the Paranoia Mangler JS plugin as well.

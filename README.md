@@ -24,6 +24,6 @@ There are also various features that are missing:
 
 # About the images and alarm file
 
-The images were created in LibreOffice Impress and pasted into Microsoft Paint. Before uploading the project to this repository, I decided to make higher-resolution images.
+The images were created in LibreOffice Impress and pasted into Microsoft Paint. Before uploading the project to this repository, I decided to make higher-resolution images. I also created the program icon in Inkscape.
 
 I made the alarm tone in REAPER using white noise along with some delay effects and Reaverbate, and possibly the Paranoia Mangler JS plugin as well.

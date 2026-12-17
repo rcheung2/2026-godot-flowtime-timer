@@ -1,5 +1,8 @@
 # 2026-godot-flowtime-timer
-Based on an alternative to Pomodoro. Using a stopwatch to track time spent on a task, it will automatically calculate a break time and play a sound when the break ends. This was decided because I wanted tasks to conclude naturally instead of being interrupted midway through flow state by an alarm, but I allowed it for break time.
+This was an archived personal project from my Desktop folder, originally created in June 2026. There are screenshots from File Explorer that will be added to a folder named "archive-time-notes" within this repository, which show what the project folder looked like in December 2026, when it was uploaded here.
+
+The app is based on an alternative to Pomodoro I had heard of online, which can be called "flowtime", "flowmodoro", etc. depending on who you ask. It uses a stopwatch to track time spent on a task and automatically calculates a break time, and from there you can start a timer that will play a sound when the break ends, as usual. Having the app handle time calculations also allows for a more complicated break time formula, which is provided below in "The Flowtime Formula" section.
+- I decided that it would be better to not play a sound for tasks that are better to conclude naturally instead of being interrupted midway through flow state by an alarm, but I allowed it for break time because many of them are relatively easy to pick up where you left off (but admittedly not always).
 
 # Running/Building the App
 
@@ -35,8 +38,6 @@ The following formula works for all of the above, and can be used to find interm
 $\frac{11}{2340}x^{2}+\frac{193}{2340}x = b$, where $x$ is work time and $b$ is break time. Both are measured in minutes.
 
 # Other Notes
-
-This was an archived personal project from my Desktop folder. There are screenshots from File Explorer that will be added to a folder named "archive-time-notes" within this repository, which show what the project folder looked like around the time it was uploaded here.
 
 I had forgotten a few things since I had last looked at the 2026-godot-2-card-trainer porting project, so some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use. I participated in various design decisions made when arranging things within the Godot editor, and there was also some Microsoft Copilot use when coming up with the formula by providing the 3 points, asking for a formula to try out, and verifying it in Desmos.
 

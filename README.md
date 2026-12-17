@@ -3,7 +3,10 @@ Based on an alternative to Pomodoro. Using a stopwatch to track time spent on a 
 
 # Running/Building the App
 
-You will need Godot downloaded to either run it directly from the editor or build the app.
+You will need Godot downloaded to either run it directly from the editor or build the app. Given GitHub file size constraints, I cannot upload the binaries, at least not through my current method of uploading my projects through the browser. You can either run the project directly through the Godot engine or use it to build the apps.
+
+You can get ready to build an app on Windows by downloading the required files from https://godotengine.org/download/windows/. These are Godot itself, which should have a prominent button on that webpage, and the Export templates, which can be found in the "All downloads" section.
+-  Building an Android app needs extra installs, namely the JDK and Android SDK, which are covered in the instructions from https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html and need to be pointed to within Godot's project settings.
 
 # How to Use
 
@@ -35,7 +38,7 @@ $\frac{11}{2340}x^{2}+\frac{193}{2340}x = b$, where $x$ is work time and $b$ is 
 
 This was an archived personal project from my Desktop folder. There are screenshots from File Explorer that will be added to a folder named "archive-time-notes" within this repository, which show what the project folder looked like around the time it was uploaded here.
 
-Some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use, but I participated in various design decisions made when arranging things within the Godot editor. There was also some Microsoft Copilot use when coming up with the formula by providing the 3 points, asking for a formula to try out, and verifying it in Desmos.
+I had forgotten a few things since I had last looked at the 2026-godot-2-card-trainer porting project, so some amount of Microsoft Copilot was used to look up how to do certain things and figuring out which built-in objects to use. I participated in various design decisions made when arranging things within the Godot editor, and there was also some Microsoft Copilot use when coming up with the formula by providing the 3 points, asking for a formula to try out, and verifying it in Desmos.
 
 There are also various features that are missing:
 - Typing in the time spent on task rather than relying on the stopwatch (while it may open up some room for cheating the system, it can be more convenient than having to remember to press the stopwatch button before starting the task)
